@@ -1,4 +1,7 @@
-﻿# Strategic Product Placement Analysis
+#FINAL PROJECT DEPLOYED LINK (might take 30 secs to load) : https://strategic-product-placement-analysis-d1hc.onrender.com/
+ 
+ 
+ # Strategic Product Placement Analysis
 
 ## Overview
 
